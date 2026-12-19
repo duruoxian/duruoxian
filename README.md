@@ -10,7 +10,7 @@
 
 <p>
   <a href="https://duruoxian-blog.pages.dev"><img alt="Blog" src="https://img.shields.io/badge/VISIT_MY_BLOG-duruoxian--blog.pages.dev-1f6feb?style=for-the-badge&logo=cloudflare&logoColor=white"></a>
-  <a href="https://github.com/duruoxian?tab=repositories"><img alt="Repos" src="https://img.shields.io/badge/Repositories-16-238636?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://github.com/duruoxian?tab=repositories"><img alt="Repos" src="https://img.shields.io/badge/Repositories-17-238636?style=for-the-badge&logo=github&logoColor=white"></a>
   <img alt="Location" src="https://img.shields.io/badge/Chongqing-China-8b949e?style=for-the-badge&logo=googlemaps&logoColor=white">
 </p>
 
